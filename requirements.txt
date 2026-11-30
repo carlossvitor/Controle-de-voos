@@ -1,0 +1,3 @@
+psycopg2-binary==2.9.13
+argon2-cffi==25.1.0
+pwinput==1.0.3
