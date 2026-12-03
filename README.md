@@ -157,7 +157,7 @@ erDiagram
 
 ## DDL do banco de dados
 
-O script abaixo é o conteúdo de `Docker/controle_voos_schema.sql` e reproduz o DDL apresentado no relatório acadêmico. Execute-o apenas em uma base vazia, pois ele cria o esquema sem remover um esquema existente.
+O script abaixo é o conteúdo de `Docker/controle_voos_schema.sql` Execute-o apenas em uma base vazia, pois ele cria o esquema sem remover um esquema existente.
 
 ```sql
 BEGIN;
@@ -247,14 +247,6 @@ CREATE TABLE controle_voos.passagens (
 
 COMMIT;
 ```
-
-## Regras do banco e limites atuais
-
-- Chaves estrangeiras impedem passagens sem voo ou passageiro cadastrado.
-- A restrição `UNIQUE (id_voo, assento)` impede a venda duplicada do mesmo assento em um voo.
-- A capacidade da aeronave deve ser positiva; tarifas e valores pagos não podem ser negativos.
-- O DDL não limita o número de passagens vendidas à capacidade da aeronave nem bloqueia, por si só, a compra de passagens para voos cancelados. Essas regras exigem validação adicional.
-- Os números de voo e localizadores são gerados aleatoriamente. Uma colisão com um código existente é rejeitada pela chave ou restrição de unicidade e precisa ser tratada pela aplicação.
 
 ## Autores
 
