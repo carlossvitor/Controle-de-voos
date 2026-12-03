@@ -10,7 +10,7 @@ CREATE TABLE controle_voos.companhias_aereas (
     nome varchar(100) NOT NULL,
     cnpj varchar(18) UNIQUE,
     telefone_contato varchar(19) NOT NULL,
-    email varchar(100) NOT NULL
+    email varchar(100) NOT NULL UNIQUE
 );
 
 CREATE TABLE controle_voos.aeronaves (
@@ -29,7 +29,7 @@ CREATE TABLE controle_voos.passageiros (
     nome varchar(255) NOT NULL,
     data_nascimento date NOT NULL,
     telefone varchar(19) NOT NULL,
-    email varchar(100) NOT NULL,
+    email varchar(100) NOT NULL UNIQUE,
     senha varchar(255) NOT NULL
 );
 
