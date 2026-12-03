@@ -18,7 +18,7 @@ Sistema de terminal em Python integrado ao PostgreSQL para cadastrar companhias 
 ├── config/
 │   └── db.py
 ├── Docker/
-│   ├── controle_voos_schema_organizado.sql
+│   ├── controle_voos_schema.sql
 │   ├── dados_teste.sql
 │   └── docker-compose.yml
 ├── regex/
@@ -55,7 +55,7 @@ Crie as tabelas em um banco vazio. O script não remove um esquema existente:
 
 ```bash
 docker compose -f Docker/docker-compose.yml exec -T postgres \
-  psql -U admin -d controle_voos < Docker/controle_voos_schema_organizado.sql
+  psql -U admin -d controle_voos < Docker/controle_voos_schema.sql
 ```
 
 Crie o ambiente virtual e instale as dependências:
@@ -157,7 +157,7 @@ erDiagram
 
 ## DDL do banco de dados
 
-O script abaixo reproduz o DDL apresentado no relatório acadêmico e cria a estrutura em uma base PostgreSQL vazia. O arquivo `Docker/controle_voos_schema_organizado.sql` do repositório tem duas diferenças: restringe `situacao` aos valores `programado`, `cancelado` e `concluido`, mas não declara `UNIQUE` para os e-mails de companhias e passageiros.
+O script abaixo é o conteúdo de `Docker/controle_voos_schema.sql` e reproduz o DDL apresentado no relatório acadêmico. Execute-o apenas em uma base vazia, pois ele cria o esquema sem remover um esquema existente.
 
 ```sql
 BEGIN;
@@ -258,4 +258,4 @@ COMMIT;
 
 ## Autores
 
-Carlos Vitor Soares Santos, Deryson Júnio Silva de Oliveira e Jose Vinicius Matias Gonçalves. Projeto apresentado em 2026/2, sob orientação da professora Tacyana Batista e do Professor Wagner Palmeira.
+Carlos Vitor Soares Santos, Deryson Júnio Silva de Oliveira e Jose Vinicius Matias Gonçalves. Projeto apresentado em 2026/2, sob orientação da professora Tacyana Batista e do professor Wagner Palmeira.
