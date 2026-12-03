@@ -258,4 +258,4 @@ COMMIT;
 
 ## Autores
 
-Carlos Vitor Soares Santos, Deryson Júnio Silva de Oliveira e Jose Vinicius Matias Gonçalves. Projeto apresentado em 2026/2, sob orientação da professora Tacyana Batista.
+Carlos Vitor Soares Santos, Deryson Júnio Silva de Oliveira e Jose Vinicius Matias Gonçalves. Projeto apresentado em 2026/2, sob orientação da professora Tacyana Batista e do Professor Wagner Palmeira.
