@@ -55,8 +55,7 @@ CREATE TABLE controle_voos.voos (
     data_partida date NOT NULL,
     hora_partida time NOT NULL,
     portao_embarque varchar(5) NOT NULL,
-    situacao varchar(12) NOT NULL DEFAULT 'programado'
-        CHECK (situacao IN ('programado', 'cancelado', 'concluido')),
+    situacao varchar(12) NOT NULL DEFAULT 'programado',
     valor_economica numeric(10, 2) NOT NULL
         CHECK (valor_economica >= 0),
     valor_executiva numeric(10, 2) NOT NULL
